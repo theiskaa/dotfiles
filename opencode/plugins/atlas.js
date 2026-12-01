@@ -1,0 +1,1 @@
+/Applications/Atlas.app/Contents/Resources/agents/atlas/opencode/atlas.js
