@@ -512,3 +512,105 @@ id = "open-claude-cowork-session"
 name = "New Cowork Session"
 symbol = "rectangle.stack.badge.plus"
 from = "open-claude-cowork-session"
+
+[[saved-action]]
+id = "send-finder-items-with-airdrop"
+name = "AirDrop"
+symbol = "dot.radiowaves.left.and.right"
+from = "send-finder-items-with-airdrop"
+
+[[saved-action]]
+id = "copy-finder-items"
+name = "Copy Files"
+symbol = "doc.on.clipboard"
+from = "copy-finder-items"
+
+[[saved-action]]
+id = "open-app-18"
+name = "Rex Beta"
+symbol = "macwindow"
+from = "open-app"
+inputs = { app = { value = "com.superlogical.rex" } }
+
+[[saved-action]]
+id = "open-link"
+name = "Confetti"
+symbol = "link"
+from = "open-link"
+inputs = { link = { value = "raycast://confetti" } }
+
+[[saved-action]]
+id = "open-app-19"
+name = "Discord"
+symbol = "macwindow"
+from = "open-app"
+inputs = { app = { value = "com.hnc.Discord" } }
+
+[[saved-action]]
+id = "open-link-2"
+name = "github.com"
+symbol = "link"
+from = "open-link"
+inputs = { link = { value = "https://github.com" } }
+
+[[saved-action]]
+id = "open-link-3"
+name = "github.com"
+symbol = "04.circle.fill"
+from = "open-link"
+inputs = { link = { value = "https://github.com" } }
+
+[[saved-action]]
+id = "choose-claude-code-model"
+name = "Claude Code Model"
+symbol = "cpu"
+from = "choose-claude-code-model"
+inputs = { models = { value = "opus,sonnet,haiku,fable,opus[1m],sonnet[1m],opusplan,default" } }
+
+[[saved-action]]
+id = "open-rex-tab"
+name = "New Tab"
+symbol = "plus.rectangle.on.rectangle"
+from = "open-rex-tab"
+
+[[saved-action]]
+id = "split-rex-right"
+name = "Split Right"
+symbol = "rectangle.split.2x1"
+from = "split-rex-right"
+
+[[saved-action]]
+id = "split-rex-down"
+name = "Split Down"
+symbol = "rectangle.split.1x2"
+from = "split-rex-down"
+
+[[saved-action]]
+id = "focus-rex-previous-tab"
+name = "Previous Tab"
+symbol = "chevron.left"
+from = "focus-rex-previous-tab"
+
+[[saved-action]]
+id = "focus-rex-next-tab"
+name = "Next Tab"
+symbol = "chevron.right"
+from = "focus-rex-next-tab"
+
+[[saved-action]]
+id = "toggle-rex-pane-zoom"
+name = "Zoom Pane"
+symbol = "arrow.up.left.and.arrow.down.right"
+from = "toggle-rex-pane-zoom"
+
+[[saved-action]]
+id = "choose-rex-session"
+name = "Sessions"
+symbol = "square.stack"
+from = "choose-rex-session"
+
+[[saved-action]]
+id = "toggle-rex-command-palette"
+name = "Command Palette"
+symbol = "command"
+from = "toggle-rex-command-palette"

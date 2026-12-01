@@ -16,16 +16,16 @@ app-ring-binding = { key-code = 58, modifiers = [], is-modifier = true, label = 
 symbol = "aqi.low"
 name = "Main"
 id = "custom.starter"
-binding = { key-code = 58, modifiers = [], is-modifier = true, label = "⌥" }
+binding = { key-code = 56, modifiers = [], is-modifier = true, label = "⇧" }
 slices = [
-  {tint = "#6BC7A0",  action = "choose-keyboard-language-5", id = "7B730974-7F12-425E-8C45-715866382716"},
-  {tint = "#7FA8FF", action = "dark-mode", id = "92F1482A-1386-4999-9787-443D5937427A"},
-  {action = "open-app", id = "72C4AAEB-A96D-41D0-B398-E080A31FD4DF", tint = "#3A54BF"},
-  {action = "open-app-13", id = "07669E26-9343-4A6C-9ADC-60D3F2EA58C8", tint = "#E14575"},
-  {action = "open-app-3", id = "BC80880F-8269-468E-8383-F8BAD7676B73", tint = "#39D954"},
-  {action = "open-app-5", id = "84AA015D-C0D0-4435-B73E-524CBF24CFDB", tint = "#00BF43"},
-  {action = "open-app-2", id = "EDE6DBEB-D6C4-4B23-83A4-F212E376344E", tint = "#2546BF"},
   {tint = "#F2B35A", action = "convert-file", id = "A31F788E-7EF8-4594-B597-2037C394A91E"},
+  {action = "choose-keyboard-language-5", id = "56D7EDE2-A48C-4FAB-8F11-B6F8A3F3FA01"},
+  {action = "open-app-13", id = "07669E26-9343-4A6C-9ADC-60D3F2EA58C8", tint = "#E14575"},
+  {action = "open-app-19", id = "F76289F7-7C8E-4A78-BC21-047C9965D8B1", tint = "#6772EF"},
+  {action = "open-app-3", id = "BC80880F-8269-468E-8383-F8BAD7676B73", tint = "#39D954"},
+  {action = "open-app-18", id = "DC75F7F3-5CC1-4C17-BE4A-850E98EF5C98"},
+  {action = "open-app-5", id = "84AA015D-C0D0-4435-B73E-524CBF24CFDB", tint = "#00BF43"},
+  {action = "choose-claude-code-model", id = "15CD07E5-9C6D-4E76-A06F-8595A1A13B54"},
 ]
 [[ring]]
 id = "1CE08FB2-6B57-4023-99FC-62773E69A939"
@@ -50,7 +50,7 @@ slices = [
 [[ring]]
 id = "4BAEAC66-5C46-4D40-A7B6-53E67D2AC56D"
 app = "com.apple.finder"
-enabled = true
+enabled = false
 name = "Finder"
 slices = [
   {action = "convert-file", id = "B9BDC74E-0548-4C78-BFE6-7713D15C9824"},
@@ -73,4 +73,20 @@ slices = [
   {action = "open-claude-chat-from-clipboard", id = "7EFD5B73-7BCF-4014-BF12-0037392D443D"},
   {action = "open-claude-code-session", id = "836A7E8D-C252-44DB-8161-31A45AE1503C"},
   {action = "open-claude-cowork-session", id = "EB522700-72E1-4BDC-AF81-2115D6C8F987"},
+]
+
+[[ring]]
+id = "4266B880-1246-4487-8071-B0FA4AB283C9"
+app = "com.superlogical.rex"
+enabled = true
+name = "Rex"
+slices = [
+  {action = "open-rex-tab", id = "77D132A6-8B32-4C56-A097-627DCF6E51EF"},
+  {action = "split-rex-right", id = "14CC877C-EC61-40F4-8B84-DB68E1536198"},
+  {action = "split-rex-down", id = "D5B00660-B54C-4885-944C-ACB1BA56FFCC"},
+  {action = "focus-rex-previous-tab", id = "DEBAFD32-D409-4E51-9CFB-C94C38137A56"},
+  {action = "focus-rex-next-tab", id = "B840C1EC-B45E-444B-B387-DC293DE097F0"},
+  {action = "toggle-rex-pane-zoom", id = "AC8EBE77-A3B5-47D9-8FF5-074076643C39"},
+  {action = "choose-rex-session", id = "35BE9CAD-611B-4713-AD5B-696387901D06"},
+  {action = "toggle-rex-command-palette", id = "8BCF630C-3F7A-4FB4-83B6-3573F00F3C1C"},
 ]
