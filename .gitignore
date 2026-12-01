@@ -30,3 +30,15 @@ claude-seo/google-api.json
 
 # tmux plugins installed by TPM
 tmux/plugins/
+
+# profiler output
+*.profraw
+
+# local state, caches and credentials
+docket/credentials.json
+cagent/
+leetgo/cache/
+hedos.toml.lock
+rex/.atlas-rex.lock
+atlas.toml.before-vm
+atlas-parked-vm/
