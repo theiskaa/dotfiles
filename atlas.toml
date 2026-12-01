@@ -1,5 +1,15 @@
-helper_uid = 505
-socket_path = "/Users/atlas/.atlas/helper/505.sock"
+output_dir = "/Users/theiskaa/Library/Application Support/Atlas/runs"
+default = "second-login"
+
+[[desktops]]
+name = "second-login"
+kind = "user"
+helper_uid = 503
+socket_path = "/Users/atlas/.atlas/helper/503.sock"
 identity_probe = "/Users/Shared/Atlas/atlas"
 input_socket = "/Users/atlas/.atlas/input/input.sock"
-output_dir = "/Users/theiskaa/Library/Application Support/Atlas/runs"
+
+[[desktops]]
+name = "vm"
+kind = "vm"
+id = "f5df557e2ba06fe3c52b5eaf"
